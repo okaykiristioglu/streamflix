@@ -1,0 +1,1 @@
+Bu paket eski Klasor Tarama ekranina geri doner. Adminde Izlenen Klasorler/Medya Tarama Merkezi yerine tek bir Klasor Tarama akisi vardir.
